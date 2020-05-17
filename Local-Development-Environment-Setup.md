@@ -21,6 +21,20 @@ Open Git Bash (**<u>Run as Administrator</u>**) and navigate to chosen directory
 
 <u>Note</u>: change FOLDER_NAME to your chosen folder name.
 
+* Open browser and navigate to **URL**: `http://192.168.35.10`
+
+* Setup WordPress
+
+
+## Clone Shared Theme from GitHub Repository
+
+* Open Git Bash (**<u>Run as Administrator</u>**)
+* Traverse to **themes** folder (..\html\wp-content\themes)
+* Clone theme from GitHub repository 
+
+`git clone https://github.com/CP3402-2020-team10/townsville_jazz.git townsville_jazz` 
+
+
 ## PHPStorm Setup
 
 Create new PHPStorm project with wp-content files.
@@ -55,15 +69,3 @@ Create new PHPStorm project with wp-content files.
 * Go to **mappings tab** and ensure local path is pointing toward your **wp-content** folder.
 * Press the **tick** above your new deployment to use as **default**.
 * Navigate to **index.php** and run through your chosen browser to ensure it is working correctly.
-
-## Sync GitHub Theme to PHPStorm Project
-
-* Open Git Bash (**<u>Run as Administrator</u>**)
-* Traverse to **themes** folder (..\html\wp-content\themes)
-* Clone theme from GitHub repository 
-
-`git clone https://github.com/CP3402-2020-team10/townsville_jazz.git townsville_jazz` 
-
-Set upstream remote tracking branch (GitHub master) which will associate with your local branch. This allows the use of **VCS** -> **Update Project**.
-
-`git branch --set-upstream-to=origin/master master`
