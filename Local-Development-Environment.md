@@ -60,7 +60,9 @@ Create new PHPStorm project with wp-content files.
 
 * Open Git Bash (**<u>Run as Administrator</u>**)
 * Traverse to **themes** folder (..\html\wp-content\themes)
-* Clone theme from GitHub repository `git clone https://github.com/CP3402-2020-team10/townsville_jazz.git townsville_jazz` 
+* Clone theme from GitHub repository 
+
+`git clone https://github.com/CP3402-2020-team10/townsville_jazz.git townsville_jazz` 
 
 Set upstream remote tracking branch (GitHub master) which will associate with your local branch. This allows the use of **VCS** -> **Update Project**.
 
