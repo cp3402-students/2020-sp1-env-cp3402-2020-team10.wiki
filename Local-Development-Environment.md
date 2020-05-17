@@ -1,7 +1,7 @@
 # Setup Guide
 
 ## Requirements
-**<u>Download and Install</u>**
+**Download and Install**
 
 * **[Node.js](https://nodejs.org/en/)**
 * **[Git](https://git-scm.com/)** 
