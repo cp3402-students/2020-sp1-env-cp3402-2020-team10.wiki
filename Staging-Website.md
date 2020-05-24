@@ -10,8 +10,3 @@
 
 * **[GCE Instance](https://cloud.google.com/compute)**: Login with Google account permitted by administrator.
   * **SSH for WordMove:** Contains public Key associated with private Key stored on the local instance.
-
-
-## Content Details
-
-## Adding Menus
