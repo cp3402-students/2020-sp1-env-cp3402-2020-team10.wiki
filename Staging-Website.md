@@ -4,7 +4,7 @@
 
 * **IP Address:** `34.70.118.163`
 
-* **WP-Admin User:** `jessekerridgebyrne`
+* **WP-Admin User:** `jessekerridge-byrne`
 
 * **WP-Admin Password:** `Qm#34G%2XgmAi5O4ag&YLQ`
 
