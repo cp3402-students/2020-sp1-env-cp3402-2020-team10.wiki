@@ -4,6 +4,6 @@
 
 * **WP-Admin User:** `jessekerridge-byrne`
 
-* **WP-Admin Password:** `Qm#34G%2XgmAi5O4ag&YLQ`
+* **WP-Admin Password:** `ko48Rb38HL$YWN^ki&M*7t`
 
 * **[AWS EC2 Instance](https://aws.amazon.com/ec2/):** Log in via SSH permitted by administrator.
