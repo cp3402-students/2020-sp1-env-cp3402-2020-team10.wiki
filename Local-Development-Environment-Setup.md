@@ -71,4 +71,4 @@ Create new PHPStorm project with wp-content files.
 * Vagrant SSH into your local Vagrant box
 * Traverse to TownsvilleJazzClub Theme folder
 * `sudo grunt`
-* **<u>Note</u>: CTRL + C to cancel watching files
+* **<u>Note</u>:** CTRL + C to cancel watching files
