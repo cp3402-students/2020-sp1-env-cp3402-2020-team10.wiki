@@ -21,6 +21,22 @@
 # Images
 * Images are organized and maintained to their relevant folders in the media library.
 
-# Menus
-* Create a menu by:
-  * 
+# Main Menu Structure:
+* **Home:** Introduction to Jazz club with call to action to become a member. 
+* **Events:** Information regarding upcoming events.
+  * **Jazz Festival**
+* **Jazz Radio:** Information/links regarding Jazz radio.
+* **Bands:** Information regarding the different bands.
+  * **Type A Personality Jazz Ensemble**
+  * **Pacific Mainstream Jazz Band**
+  * **Stokes Nicholson Big Band**
+  * **Counterpoint**
+  * **TRB4 (The Reg Braun Four)**
+* **Gallery:** Photo album.
+  * **Drop down menu from 2011 - 2019**
+* **History:** Information regarding the history of the Jazz Club.
+* **Find us:** Contact Information and Address. 
+* **Become a member:** Form to become a member.
+
+
+# Footer Structure:
