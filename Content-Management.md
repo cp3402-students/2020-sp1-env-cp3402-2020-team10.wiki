@@ -1,16 +1,25 @@
 # Plugins
 
-* **FileBird:** Organize images into sub-folders (Lite Version - Up to 10 folders).
+* **[FileBird:](https://wordpress.org/plugins/filebird/)** Organize images into sub-folders (Lite Version - Up to 10 folders).
+* **Form plugin**
+* **Call to action plugin**
 
 # Pages
 
-* **Home:** 
-* **Events:**
-* **Photos:**
-* **Bands:**
-* **About Us:**
-* **Location:**
-* **History:**
-* **Members:**
+* **Home:** Introduction to Jazz club with call to action to become a member. 
+* **Events:** Displays all information relevant to upcoming events.
+* **Bands:** Information regarding the different bands.
+* **Gallery:** Photo album.
+* **History:** Information regarding the history of the Jazz Club.
+* **Find us:** Contact Information and Address. 
+* **Become a member:** Form to become a member.
 
-# Posts
+# Header Blocks
+* **Jazz Radio:** Start of each page to promote link to Jazz Radio.
+
+# Images
+* Images are organized and maintained to their relevant folders in the media library.
+
+# Menus
+* Create a menu by:
+  * 
