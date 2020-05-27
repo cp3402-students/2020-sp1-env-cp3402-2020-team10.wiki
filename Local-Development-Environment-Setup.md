@@ -62,7 +62,13 @@ Create new PHPStorm project with wp-content files.
 
 ## Clone wp-content repository from GitHub repository
 
-* **<u>Delete</u> wp-content folder from current html directory (..\html\wp-content)
+* **<u>Delete</u>** wp-content folder from current html directory (..\html\wp-content)
 * Open Git Bash (**<u>Run as Administrator</u>**)
 * Traverse to **html** folder (..\html)
 * `git clone https://github.com/CP3402-2020-team10/wp-content wp-content`
+
+## Enable File Watching using Grunt
+* Vagrant SSH into your local Vagrant box
+* Traverse to TownsvilleJazzClub Theme folder
+* `sudo grunt`
+* **<u>Note</u>: CTRL + C to cancel watching files
