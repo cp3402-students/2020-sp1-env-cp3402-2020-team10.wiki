@@ -39,8 +39,8 @@
 * Become a member
 
 # Footer Structure:
-* **Facebook**
-* **Email Address**
-* **Jazz Radio**
-* **Find Us**
-* **Become a Member**
+* Facebook
+* Email Address
+* Jazz Radio
+* Find Us
+* Become a Member
