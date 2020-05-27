@@ -7,7 +7,8 @@
 # Pages
 
 * **Home:** Introduction to Jazz club with call to action to become a member. 
-* **Events:** Displays all information relevant to upcoming events.
+* **Events:** Information regarding upcoming events.
+* **Jazz Radio:** Information/links regarding Jazz radio.
 * **Bands:** Information regarding the different bands.
 * **Gallery:** Photo album.
 * **History:** Information regarding the history of the Jazz Club.
