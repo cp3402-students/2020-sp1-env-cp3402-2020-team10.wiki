@@ -26,6 +26,10 @@ Open Git Bash (**<u>Run as Administrator</u>**) and navigate to chosen directory
 * Setup WordPress
 
 
+
+
+
+
 ## Clone Shared Theme from GitHub Repository
 
 * Open Git Bash (**<u>Run as Administrator</u>**)
@@ -33,6 +37,13 @@ Open Git Bash (**<u>Run as Administrator</u>**) and navigate to chosen directory
 * Clone theme from GitHub repository 
 
 `git clone https://github.com/CP3402-2020-team10/townsville_jazz.git townsville_jazz` 
+
+
+
+
+
+
+
 
 
 ## PHPStorm Setup
@@ -69,3 +80,14 @@ Create new PHPStorm project with wp-content files.
 * Go to **mappings tab** and ensure local path is pointing toward your **wp-content** folder.
 * Press the **tick** above your new deployment to use as **default**.
 * Navigate to **index.php** and run through your chosen browser to ensure it is working correctly.
+
+## Pull wp-content from GitHub repository containing theme/plugins
+
+* Open Git Bash (**<u>Run as Administrator</u>**)
+* Traverse to **wp-content** folder (..\html\wp-content)
+* Initialize git repository: `git init`
+* Add wp-content files to git: `git add .`
+* Add remote repository: `git remote add `
+* Initial commit: `git commit -m "Initial Commit"`
+* Pull from remote repository: `git pull origin master --allow-unrelated-histories
+* Set upstream to push to origin: `git push
