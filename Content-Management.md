@@ -14,9 +14,6 @@
 * **Find us:** Contact Information and Address. 
 * **Become a member:** Form to become a member.
 
-* **Jazz Festival**
-* **
-
 # Reusable Blocks
 * **Jazz Radio:** Start of each page to promote link to Jazz Radio.
 * **Call To Action (Become a member):** After Jazz Radio block/end of page to promote link to becoming a member.
