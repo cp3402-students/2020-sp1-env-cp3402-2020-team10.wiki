@@ -60,13 +60,9 @@ Create new PHPStorm project with wp-content files.
 * Press the **tick** above your new deployment to use as **default**.
 * Navigate to **index.php** and run through your chosen browser to ensure it is working correctly.
 
-## Pull wp-content from GitHub repository containing theme/plugins
+## Clone wp-content repository from GitHub repository
 
+* **<u>Delete</u> wp-content folder from current html directory (..\html\wp-content)
 * Open Git Bash (**<u>Run as Administrator</u>**)
-* Traverse to **wp-content** folder (..\html\wp-content)
-* Initialize git repository: `git init`
-* Add wp-content files to git: `git add .`
-* Add remote repository: `git remote add `
-* Initial commit: `git commit -m "Initial Commit"`
-* Pull from remote repository: `git pull origin master --allow-unrelated-histories`
-* Set upstream to push to origin: `git push --set-upstream origin master`
+* Traverse to **html** folder (..\html)
+* `git clone https://github.com/CP3402-2020-team10/wp-content wp-content`
