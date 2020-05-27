@@ -1,8 +1,7 @@
 # Plugins
 
 * **[FileBird:](https://wordpress.org/plugins/filebird/)** Organize images into sub-folders (Lite Version - Up to 10 folders).
-* **Form plugin**
-* **Call to action plugin**
+* **[WPForms:](https://wpforms.com/)** Create custom form for user to input their details to become a member. Submitting a form will email the user's details to the site's email address: townsvillejazzclub.team10@gmail.com
 
 # Pages
 
