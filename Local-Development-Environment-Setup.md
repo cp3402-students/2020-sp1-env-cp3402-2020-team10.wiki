@@ -25,27 +25,6 @@ Open Git Bash (**<u>Run as Administrator</u>**) and navigate to chosen directory
 
 * Setup WordPress
 
-
-
-
-
-
-## Clone Shared Theme from GitHub Repository
-
-* Open Git Bash (**<u>Run as Administrator</u>**)
-* Traverse to **themes** folder (..\html\wp-content\themes)
-* Clone theme from GitHub repository 
-
-`git clone https://github.com/CP3402-2020-team10/townsville_jazz.git townsville_jazz` 
-
-
-
-
-
-
-
-
-
 ## PHPStorm Setup
 
 Create new PHPStorm project with wp-content files.
@@ -89,5 +68,5 @@ Create new PHPStorm project with wp-content files.
 * Add wp-content files to git: `git add .`
 * Add remote repository: `git remote add `
 * Initial commit: `git commit -m "Initial Commit"`
-* Pull from remote repository: `git pull origin master --allow-unrelated-histories
-* Set upstream to push to origin: `git push
+* Pull from remote repository: `git pull origin master --allow-unrelated-histories`
+* Set upstream to push to origin: `git push --set-upstream origin master`
