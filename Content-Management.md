@@ -23,17 +23,17 @@
 
 # Main Menu Structure:
 * **Home**
-* **Events**
+* **Events (Drop Down)**
   * **Jazz Festival**
 * **Jazz Radio**
-* **Bands** 
+* **Bands (Drop Down)** 
   * **Type A Personality Jazz Ensemble**
   * **Pacific Mainstream Jazz Band**
   * **Stokes Nicholson Big Band**
   * **Counterpoint**
   * **TRB4 (The Reg Braun Four)**
-* **Gallery**
-  * **Drop down menu from 2011 - 2019**
+* **Gallery (Drop Down)**
+  * **2011 - 2019**
 * **History**
 * **Find us** 
 * **Become a member**
