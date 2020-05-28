@@ -2,7 +2,7 @@
 
 * **[FileBird:](https://wordpress.org/plugins/filebird/)** Organize images into sub-folders (Lite Version - Up to 10 folders).
 * **[WPForms:](https://wpforms.com/)** Create custom form for user to input their details to become a member. Submitting a form will email the user's details to the site's email address: townsvillejazzclub.team10@gmail.com
-* **[WP Mail SMTP:](https://wordpress.org/plugins/wp-mail-smtp/)** Allows sending emails reliably through a SMTP provider.
+* **[WP Mail SMTP:](https://wordpress.org/plugins/wp-mail-smtp/)** Allows sending emails reliably through our SMTP provider - [SendinBlue](https://www.sendinblue.com/).
 
 # Pages
 
