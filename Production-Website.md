@@ -1,6 +1,6 @@
 # Production Website Details
 
-* **IP Address:** `3.219.221.50`
+* **IP Address:** `https://ec2-3-219-221-50.compute-1.amazonaws.com`
 
 * **WP-Admin User:** `jessekerridge-byrne`
 
