@@ -16,8 +16,8 @@
 * **Become a member:** Form to become a member.
 
 # Reusable Blocks
-* **Jazz Radio:** Promote link to Jazz Radio.
-* **Call To Action (Become a member):** Promote Becoming a Member sign up page.
+* **Jazz Events:** Promote events page.
+* **Become a member:** Promote sign up page.
 
 # Images
 * Images are organized and maintained to their relevant folders in the media library.
