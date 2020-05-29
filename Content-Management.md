@@ -34,8 +34,12 @@
   * **Counterpoint**
   * **TRB4 (The Reg Braun Four)**
 * **Gallery (Drop Down)**
-  * **2011 - 2019**
-* History
+  * **2011 - 2020**
+* **History (Drop Down)**
+  * Newsletters
+  * Step Out Step Up
+  * Junior Jazz
+  * Teen Jazz
 * Find us
 * Become a member
 
